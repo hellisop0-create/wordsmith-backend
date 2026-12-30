@@ -14,6 +14,7 @@ class Cors
             'http://localhost:3000',
             'http://127.0.0.1:5173',
             'http://localhost:5173',
+            'https://wordsmith-mobile-blogging-platform.wasmer.app',
             rtrim((string) env('FRONTEND_URL', ''), '/'),
         ];
 
