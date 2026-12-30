@@ -1,0 +1,555 @@
+{
+  "meta": {
+    "adminClaimed": false,
+    "seedVersion": 1
+  },
+  "users": [
+    {
+      "id": "usr_elena",
+      "username": "elena",
+      "displayName": "Elena Vance",
+      "email": "elena@wordsmith.example",
+      "passwordHash": "3e41ffe8f78bde89e158b860170b30af:70febdc48f690daa89ad0e89c2c72418fce8af3e1ef8903e005b975425f5f5722831596816985afa84fb2130fc42e1e2270b6773ef63d3f5d49865f78b49d20d",
+      "role": "user",
+      "bio": "Staff product designer writing about editorial typography, interface rhythm, and calm software.",
+      "location": "Portland, OR",
+      "website": "https://elenavance.example",
+      "avatarTone": "slate",
+      "isBanned": false,
+      "createdAt": "2026-08-10T05:52:01.096Z"
+    },
+    {
+      "id": "usr_marcus",
+      "username": "marcus",
+      "displayName": "Marcus Chen",
+      "email": "marcus@wordsmith.example",
+      "passwordHash": "3e41ffe8f78bde89e158b860170b30af:70febdc48f690daa89ad0e89c2c72418fce8af3e1ef8903e005b975425f5f5722831596816985afa84fb2130fc42e1e2270b6773ef63d3f5d49865f78b49d20d",
+      "role": "user",
+      "bio": "Distributed systems engineer focused on predictable performance, databases, and small reliable tools.",
+      "location": "Seattle, WA",
+      "website": "https://marcuschen.example",
+      "avatarTone": "charcoal",
+      "isBanned": false,
+      "createdAt": "2026-09-07T05:52:01.097Z"
+    },
+    {
+      "id": "usr_priya",
+      "username": "priya",
+      "displayName": "Priya Nair",
+      "email": "priya@wordsmith.example",
+      "passwordHash": "3e41ffe8f78bde89e158b860170b30af:70febdc48f690daa89ad0e89c2c72418fce8af3e1ef8903e005b975425f5f5722831596816985afa84fb2130fc42e1e2270b6773ef63d3f5d49865f78b49d20d",
+      "role": "user",
+      "bio": "Technology essayist covering independent publishing, digital craft, and sustainable web culture.",
+      "location": "Toronto, ON",
+      "website": "https://priyanair.example",
+      "avatarTone": "stone",
+      "isBanned": false,
+      "createdAt": "2026-09-24T05:52:01.097Z"
+    },
+    {
+      "id": "usr_david",
+      "username": "david",
+      "displayName": "David Okafor",
+      "email": "david@wordsmith.example",
+      "passwordHash": "3e41ffe8f78bde89e158b860170b30af:70febdc48f690daa89ad0e89c2c72418fce8af3e1ef8903e005b975425f5f5722831596816985afa84fb2130fc42e1e2270b6773ef63d3f5d49865f78b49d20d",
+      "role": "user",
+      "bio": "Frontend architect exploring web accessibility, mobile reading ergonomics, and fast rendering.",
+      "location": "London, UK",
+      "website": "https://davidokafor.example",
+      "avatarTone": "steel",
+      "isBanned": false,
+      "createdAt": "2026-10-11T05:52:01.097Z"
+    },
+    {
+      "id": "usr_hannah",
+      "username": "hannah",
+      "displayName": "Hannah Brooks",
+      "email": "hannah@wordsmith.example",
+      "passwordHash": "3e41ffe8f78bde89e158b860170b30af:70febdc48f690daa89ad0e89c2c72418fce8af3e1ef8903e005b975425f5f5722831596816985afa84fb2130fc42e1e2270b6773ef63d3f5d49865f78b49d20d",
+      "role": "user",
+      "bio": "Engineering manager sharing practical notes on written specs, deep focus, and remote teams.",
+      "location": "Chicago, IL",
+      "website": "https://hannahbrooks.example",
+      "avatarTone": "zinc",
+      "isBanned": false,
+      "createdAt": "2026-10-25T05:52:01.097Z"
+    },
+    {
+      "id": "usr_spammer",
+      "username": "promo_deals",
+      "displayName": "Quick Deals Bot",
+      "email": "promo@spam.example",
+      "passwordHash": "3e41ffe8f78bde89e158b860170b30af:70febdc48f690daa89ad0e89c2c72418fce8af3e1ef8903e005b975425f5f5722831596816985afa84fb2130fc42e1e2270b6773ef63d3f5d49865f78b49d20d",
+      "role": "user",
+      "bio": "Daily affiliate links and promotional drops.",
+      "location": "",
+      "website": "",
+      "avatarTone": "graphite",
+      "isBanned": false,
+      "createdAt": "2026-12-22T05:52:01.097Z"
+    },
+    {
+      "id": "usr_4f17db2ae30e",
+      "username": "zaheerhusen01",
+      "displayName": "Zaheer Hussain",
+      "email": "wonatif262@beykoo.com",
+      "passwordHash": "068411ff0782fab153acab638c2307e8:1257cd7f71bf090cdfad0b87345c9b735826ecaa3ada63106afccc88f865752f6a83232c6d82e150667f6b5e00d0ede15b5ee746e35d909740b351510489c288",
+      "role": "user",
+      "bio": "",
+      "location": "",
+      "website": "",
+      "avatarTone": "slate",
+      "isBanned": false,
+      "createdAt": "2026-12-28T07:00:19.499Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat_tech",
+      "name": "Tech",
+      "slug": "tech",
+      "description": "Software architecture, systems thinking, and practical engineering.",
+      "createdAt": "2026-07-31T05:52:01.097Z"
+    },
+    {
+      "id": "cat_design",
+      "name": "Design",
+      "slug": "design",
+      "description": "Editorial typography, layout craft, and mobile-first ergonomics.",
+      "createdAt": "2026-07-31T05:52:01.097Z"
+    },
+    {
+      "id": "cat_culture",
+      "name": "Culture",
+      "slug": "culture",
+      "description": "Essays on digital life, independent writing, and modern work.",
+      "createdAt": "2026-07-31T05:52:01.097Z"
+    },
+    {
+      "id": "cat_productivity",
+      "name": "Productivity",
+      "slug": "productivity",
+      "description": "Sustainable habits, deep work, and clear technical writing.",
+      "createdAt": "2026-08-30T05:52:01.097Z"
+    },
+    {
+      "id": "cat_engineering",
+      "name": "Engineering",
+      "slug": "engineering",
+      "description": "Deep dives into web performance, security, and resilient APIs.",
+      "createdAt": "2026-09-19T05:52:01.097Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "pst_calm_interfaces",
+      "slug": "a-digital-approach-for-calm-editorial-interfaces",
+      "title": "A Digital Approach for Calm Editorial Interfaces",
+      "excerpt": "Why restraint, generous margins, and clear typographic hierarchy outperform loud dashboards when readers come to think deeply.",
+      "content": "Great reading interfaces disappear the moment you begin the second paragraph. Instead of competing for attention with glowing borders, nested cards, or shifting gradients, calm design lets sentence structure and whitespace do the real work.\n\n## Designing for Quiet Focus\n\nWhen readers open a long-form article on a phone, they bring finite attention and limited vertical space. Removing redundant toolbars and visual chrome gives every headline room to breathe.\n\nA reliable baseline starts with three choices:\n\n- **Readable line measure**: Keep paragraphs between 60 and 72 characters on desktop, and full-width with balanced 16â€“20px horizontal gutters on mobile.\n- **Generous leading**: Editorial body copy reads comfortably between 1.65 and 1.8 line-height, especially at 17px or 18px.\n- **Single focal anchor**: Give each screen one clear primary action instead of competing buttons.\n\n## Why Mobile-First Matters Even on Desktop\n\nDesigning for a 390px viewport forces honest editing decisions. Every secondary widget, sidebar card, and filter has to earn its place before it ever graduates to a widescreen layout.\n\n> Good typography is not decoration placed on top of writing. It is the architecture that carries an argument from the first line to the last.\n\n### Practical Checks Before Publishing\n\n1. Test the article on a narrow screen with zero horizontal scrolling.\n2. Verify heading hierarchy jumps cleanly from H1 to H2 to H3.\n3. Keep metadata quiet using simple typographic separators rather than boxed badges.\n\nWhen these fundamentals hold together, the platform fades into the background and readers remember the ideasâ€”not the chrome.",
+      "authorId": "usr_elena",
+      "categorySlug": "design",
+      "tags": [
+        "design",
+        "typography",
+        "editorial"
+      ],
+      "coverPreset": "wave-silver",
+      "coverUrl": "",
+      "status": "published",
+      "views": 4284,
+      "readTimeMinutes": 2,
+      "createdAt": "2026-12-28T02:52:01.097Z",
+      "updatedAt": "2026-12-28T02:52:01.097Z",
+      "publishedAt": "2026-12-28T02:52:01.097Z"
+    },
+    {
+      "id": "pst_fast_mobile_reading",
+      "slug": "how-to-make-your-web-writing-tools-fast-on-every-phone",
+      "title": "How to Make Your Web Writing Tools Fast on Every Phone",
+      "excerpt": "Practical lessons from profiling touch latency, disabling heavy scroll effects on mobile viewports, and keeping DOM trees lean.",
+      "content": "Most reading and writing apps feel snappy on a desktop workstation plugged into AC power. On a mid-range phone riding a shaky train connection, unnecessary animations and bloated scripts turn a simple article scroll into stutter.\n\n## Cut Expensive Effects Below Desktop Widths\n\nParallax listeners, animated gradient shifts, and rotating border effects consume GPU cycles that mobile browsers would rather spend keeping scroll momentum smooth.\n\n```css\n@media (max-width: 991px) {\n  .motion-optional {\n    animation: none !important;\n    transition: none !important;\n  }\n}\n```\n\nRestricting complex motion to larger viewports preserves battery life and guarantees deterministic rendering across compact devices.\n\n## Keep Interaction Latency Under 100ms\n\nReaders expect immediate visual feedback when they clap for a post, bookmark a story, or switch a category filter.\n\n- **Use optimistic UI updates** paired with rollback on server errors.\n- **Avoid layout-thrashing animations**â€”stick strictly to `transform` and `opacity`.\n- **Defer secondary panels** like nested comments until the reader scrolls near them.\n\n### Measuring What Readers Feel\n\nRather than chasing synthetic benchmarks alone, open your app on a throttled viewport and complete one full journey: search, open an article, save a bookmark, and submit a comment. Any hesitation you notice is worth removing.",
+      "authorId": "usr_marcus",
+      "categorySlug": "tech",
+      "tags": [
+        "performance",
+        "mobile",
+        "engineering"
+      ],
+      "coverPreset": "arch-horizon",
+      "coverUrl": "",
+      "status": "published",
+      "views": 3190,
+      "readTimeMinutes": 1,
+      "createdAt": "2026-12-27T23:52:01.097Z",
+      "updatedAt": "2026-12-27T23:52:01.097Z",
+      "publishedAt": "2026-12-27T23:52:01.097Z"
+    },
+    {
+      "id": "pst_white_space_culture",
+      "slug": "why-independent-writing-culture-needs-slower-spaces",
+      "title": "Why Independent Writing Culture Needs Slower Spaces",
+      "excerpt": "Algorithms reward urgency and outrage. Small editorial communities flourish when writers have room to revise, cite, and converse thoughtfully.",
+      "content": "Open nearly any modern feed and you will feel a quiet pressure to react within minutes. Nuanced observations rarely survive that cadence because thoughtful prose takes time to settle.\n\n## The Difference Between Posts and Essays\n\nShort status updates are great for sharing quick links. Essays do something slower: they preserve reasoning, lay out counterarguments, and invite readers into a genuine conversation.\n\nWhen platforms give writers clean drafting workflows, readable typography, and calm comment threads, the tone of the entire community shifts. People read further before replying. Disagreeing becomes sharper and kinder at the same time.\n\n## Building Small Rooms Worth Returning To\n\nEvery healthy publication balances openness with clear stewardship:\n\n- **Clear community norms** around spam, harassment, and original work.\n- **Lightweight curation** that elevates useful essays rather than clickbait.\n- **Simple moderation tools** so bad-faith posts disappear quickly without slowing down genuine writers.\n\n> The best corners of the internet still feel like a well-lit reading roomâ€”unhurried, curious, and built to last.",
+      "authorId": "usr_priya",
+      "categorySlug": "culture",
+      "tags": [
+        "culture",
+        "writing",
+        "community"
+      ],
+      "coverPreset": "folds-linen",
+      "coverUrl": "",
+      "status": "published",
+      "views": 2845,
+      "readTimeMinutes": 1,
+      "createdAt": "2026-12-27T18:52:01.097Z",
+      "updatedAt": "2026-12-27T18:52:01.097Z",
+      "publishedAt": "2026-12-27T18:52:01.097Z"
+    },
+    {
+      "id": "pst_xss_safe_markdown",
+      "slug": "rendering-user-submitted-markdown-safely-without-raw-html",
+      "title": "Rendering User-Submitted Markdown Safely Without Raw HTML",
+      "excerpt": "A practical blueprint for turning untrusted articles and comments into structured React elements while blocking script injection.",
+      "content": "Accepting formatted writing from multiple users is one of the first places web apps accidentally introduce cross-site scripting bugs. Passing markdown strings straight through a permissive HTML injector opens the door to malicious attributes and script payloads.\n\n## Parse Into Structured Nodes Instead\n\nThe safest rendering pipeline in React never hands raw HTML strings to the browser. Instead, a compact parser converts headings, lists, blockquotes, links, and code blocks into plain data tokens and renders native JSX elements.\n\n### Rules That Hold Up in Practice\n\n1. **Validate every link protocol**: Accept only `https:`, `http:`, `/`, or `#` targets. Reject `javascript:` and `data:` schemes before rendering an anchor tag.\n2. **Escape code blocks naturally**: Placing code inside React text children guarantees brackets and quotes appear literally.\n3. **Bound input sizes on the server**: Enforce maximum lengths on titles, excerpts, comments, and article bodies before persistence.\n\n```ts\nexport function isSafeHref(url: string): boolean {\n  if (url.startsWith('/') || url.startsWith('#')) return !url.startsWith('//');\n  try {\n    const parsed = new URL(url);\n    return parsed.protocol === 'https:' || parsed.protocol === 'http:';\n  } catch {\n    return false;\n  }\n}\n```\n\nClean security rarely requires heavy dependencies. Simple structural boundaries remove whole categories of risk at once.",
+      "authorId": "usr_david",
+      "categorySlug": "engineering",
+      "tags": [
+        "security",
+        "react",
+        "markdown"
+      ],
+      "coverPreset": "grid-blueprint",
+      "coverUrl": "",
+      "status": "published",
+      "views": 2411,
+      "readTimeMinutes": 1,
+      "createdAt": "2026-12-27T05:52:01.097Z",
+      "updatedAt": "2026-12-27T05:52:01.097Z",
+      "publishedAt": "2026-12-27T05:52:01.097Z"
+    },
+    {
+      "id": "pst_written_specs",
+      "slug": "writing-better-technical-specs-in-half-the-time",
+      "title": "Writing Better Technical Specs in Half the Time",
+      "excerpt": "A lightweight three-part template that replaces bloated design docs with clear decisions, trade-offs, and concrete rollout steps.",
+      "content": "Long technical documents often fail for a simple reason: nobody reads past page two. By shifting from exhaustive descriptions to sharp written decisions, teams ship with fewer surprises.\n\n## The Three-Part Spec\n\nEvery useful proposal answers three questions on the first screen:\n\n- **What problem are we solving right now?** State the constraint in two sentences with concrete evidence.\n- **What trade-off are we accepting?** Name the alternative you rejected and why.\n- **How will we know it worked?** Pick one observable outcome and a clear date to check it.\n\n## Edit Ruthlessly Before Sharing\n\nWrite your first draft freely, then cut thirty percent of the words. Replace passive phrasing with direct verbs. If a paragraph does not change a reader's decision, move it to an appendix or delete it outright.\n\n### Why Clear Writing Scales Teams\n\nMeetings end when the calendar block expires. A clear one-page memo keeps aligning engineers, designers, and reviewers weeks after the conversation ends.",
+      "authorId": "usr_hannah",
+      "categorySlug": "productivity",
+      "tags": [
+        "productivity",
+        "writing",
+        "leadership"
+      ],
+      "coverPreset": "monolith-mist",
+      "coverUrl": "",
+      "status": "published",
+      "views": 1960,
+      "readTimeMinutes": 1,
+      "createdAt": "2026-12-26T05:52:01.097Z",
+      "updatedAt": "2026-12-26T05:52:01.097Z",
+      "publishedAt": "2026-12-26T05:52:01.097Z"
+    },
+    {
+      "id": "pst_thumb_ergonomics",
+      "slug": "designing-comfortable-touch-targets-for-one-handed-reading",
+      "title": "Designing Comfortable Touch Targets for One-Handed Reading",
+      "excerpt": "Simple geometry guidelinesâ€”44px hitboxes, compact sticky bars, and bottom navigationâ€”that make mobile apps feel effortless.",
+      "content": "Most articles are discovered and read with a single thumb. Yet plenty of web apps shrink desktop buttons until bookmark icons and reply links become frustrating needle-threading exercises.\n\n## Start With the 44px Rule\n\nEven when a bookmark icon draws cleanly at 18px, its interactive container should span at least 44 by 44 pixels. Extra invisible tap padding keeps the visual layout airy while cutting accidental mis-taps sharply.\n\n## Respect the Sticky Budget\n\nA sticky header plus a floating banner plus a thick bottom toolbar can easily swallow a quarter of a compact phone screen. Keep combined fixed navigation compactâ€”under fifteen percent of viewport heightâ€”so the story stays front and center.\n\n- Put primary navigation within natural thumb reach at the bottom.\n- Keep top headers to brand identity, quick search, and one key action.\n- Reserve modal sheets for focused tasks like reporting or editing profiles.",
+      "authorId": "usr_elena",
+      "categorySlug": "design",
+      "tags": [
+        "design",
+        "mobile",
+        "accessibility"
+      ],
+      "coverPreset": "circles-dusk",
+      "coverUrl": "",
+      "status": "published",
+      "views": 1620,
+      "readTimeMinutes": 1,
+      "createdAt": "2026-12-25T05:52:01.097Z",
+      "updatedAt": "2026-12-25T05:52:01.097Z",
+      "publishedAt": "2026-12-25T05:52:01.097Z"
+    },
+    {
+      "id": "pst_simple_rate_limiting",
+      "slug": "practical-login-protection-and-role-checks-for-express-apis",
+      "title": "Practical Login Protection and Role Checks for Express APIs",
+      "excerpt": "How to layer password hashing, generic error responses, strict admin route guards, and rate limiting without slowing legitimate users.",
+      "content": "Authentication bugs rarely happen because a developer forgot to hash a password. They happen at the edges: verbose error messages that leak account existence, missing role checks on a secondary route, or admin endpoints that rely on hiding a button in the UI.\n\n## Enforce Boundaries on the Server\n\nNever treat client-side route guards as security. Every privileged route must validate three conditions before reading or mutating data:\n\n1. A valid, unexpired server session exists.\n2. The authenticated account carries the required role.\n3. The account is active and not banned.\n\n## Return Boring Error Messages\n\nDuring login, return a single generic messageâ€”such as invalid email or passwordâ€”whether the email is missing, the password fails, or the account lacks permission. Combine that with per-IP and per-account rate limiting to frustrate automated guessing.\n\n## Store Salted Strong Hashes\n\nUse Node's built-in `crypto.scrypt` with a unique random salt per account and compare derived buffers via `crypto.timingSafeEqual`. Standard library primitives eliminate entire classes of fragile third-party configuration issues.",
+      "authorId": "usr_marcus",
+      "categorySlug": "tech",
+      "tags": [
+        "tech",
+        "security",
+        "backend"
+      ],
+      "coverPreset": "prism-slate",
+      "coverUrl": "",
+      "status": "published",
+      "views": 2140,
+      "readTimeMinutes": 1,
+      "createdAt": "2026-12-24T05:52:01.097Z",
+      "updatedAt": "2026-12-24T05:52:01.097Z",
+      "publishedAt": "2026-12-24T05:52:01.097Z"
+    },
+    {
+      "id": "pst_spam_promo",
+      "slug": "flash-sale-click-here-for-instant-95-discount-codes",
+      "title": "FLASH SALE!! Click Here for Instant 95% Discount Codes!!!",
+      "excerpt": "Limited time secret affiliate links and unbeatable crypto bonus giveaways posted every hour right here.",
+      "content": "Check out these guaranteed instant bonuses and secret discount links. Share this with five friends right now to unlock free gift cards and unlimited referral payouts!",
+      "authorId": "usr_spammer",
+      "categorySlug": "tech",
+      "tags": [
+        "deals",
+        "promo"
+      ],
+      "coverPreset": "prism-slate",
+      "coverUrl": "",
+      "status": "published",
+      "views": 313,
+      "readTimeMinutes": 1,
+      "createdAt": "2026-12-28T00:52:01.097Z",
+      "updatedAt": "2026-12-28T00:52:01.097Z",
+      "publishedAt": "2026-12-28T00:52:01.097Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "cmt_1",
+      "postId": "pst_calm_interfaces",
+      "authorId": "usr_marcus",
+      "parentId": null,
+      "content": "Completely agree on line measure. Dropping our documentation width from 960px to 720px immediately made long specs easier to finish.",
+      "createdAt": "2026-12-28T03:52:01.098Z",
+      "updatedAt": "2026-12-28T03:52:01.098Z"
+    },
+    {
+      "id": "cmt_2",
+      "postId": "pst_calm_interfaces",
+      "authorId": "usr_elena",
+      "parentId": "cmt_1",
+      "content": "Yes! Once lines cross ~75 characters, your eye starts losing the return sweep on every paragraph.",
+      "createdAt": "2026-12-28T04:52:01.098Z",
+      "updatedAt": "2026-12-28T04:52:01.098Z"
+    },
+    {
+      "id": "cmt_3",
+      "postId": "pst_calm_interfaces",
+      "authorId": "usr_priya",
+      "parentId": null,
+      "content": "The tip about keeping metadata unboxed with simple separators is huge. Feeds feel so much calmer without pill clutter.",
+      "createdAt": "2026-12-28T04:52:01.098Z",
+      "updatedAt": "2026-12-28T04:52:01.098Z"
+    },
+    {
+      "id": "cmt_4",
+      "postId": "pst_fast_mobile_reading",
+      "authorId": "usr_david",
+      "parentId": null,
+      "content": "Turning off heavy transitions under 991px cut jitter completely on older Android devices in our tests.",
+      "createdAt": "2026-12-28T01:52:01.098Z",
+      "updatedAt": "2026-12-28T01:52:01.098Z"
+    },
+    {
+      "id": "cmt_5",
+      "postId": "pst_spam_promo",
+      "authorId": "usr_spammer",
+      "parentId": null,
+      "content": "Reply \"WIN\" below for instant bonus codes and spammy referral links!",
+      "createdAt": "2026-12-28T02:52:01.098Z",
+      "updatedAt": "2026-12-28T02:52:01.098Z"
+    },
+    {
+      "id": "cmt_2208e7d20899",
+      "postId": "pst_calm_interfaces",
+      "authorId": "usr_4f17db2ae30e",
+      "parentId": null,
+      "content": "very nice",
+      "createdAt": "2026-12-28T07:00:48.587Z",
+      "updatedAt": "2026-12-28T07:00:48.587Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rpt_1",
+      "targetType": "post",
+      "targetId": "pst_spam_promo",
+      "reporterId": "usr_elena",
+      "reason": "Spam",
+      "details": "Repeated promotional affiliate post unrelated to Wordsmith topics.",
+      "status": "pending",
+      "createdAt": "2026-12-28T01:52:01.098Z",
+      "resolvedAt": null,
+      "resolvedBy": null
+    },
+    {
+      "id": "rpt_2",
+      "targetType": "comment",
+      "targetId": "cmt_5",
+      "reporterId": "usr_marcus",
+      "reason": "Spam",
+      "details": "Promotional bot reply soliciting referral clicks.",
+      "status": "pending",
+      "createdAt": "2026-12-28T03:52:01.098Z",
+      "resolvedAt": null,
+      "resolvedBy": null
+    },
+    {
+      "id": "rpt_3",
+      "targetType": "user",
+      "targetId": "usr_spammer",
+      "reporterId": "usr_priya",
+      "reason": "Misleading account",
+      "details": "Account exclusively posts affiliate links across unrelated categories.",
+      "status": "pending",
+      "createdAt": "2026-12-28T04:52:01.098Z",
+      "resolvedAt": null,
+      "resolvedBy": null
+    }
+  ],
+  "follows": [
+    {
+      "followerId": "usr_elena",
+      "followingId": "usr_marcus",
+      "createdAt": "2026-11-18T05:52:01.098Z"
+    },
+    {
+      "followerId": "usr_elena",
+      "followingId": "usr_priya",
+      "createdAt": "2026-11-23T05:52:01.098Z"
+    },
+    {
+      "followerId": "usr_marcus",
+      "followingId": "usr_elena",
+      "createdAt": "2026-11-26T05:52:01.098Z"
+    },
+    {
+      "followerId": "usr_priya",
+      "followingId": "usr_elena",
+      "createdAt": "2026-12-03T05:52:01.098Z"
+    },
+    {
+      "followerId": "usr_david",
+      "followingId": "usr_elena",
+      "createdAt": "2026-12-08T05:52:01.098Z"
+    },
+    {
+      "followerId": "usr_david",
+      "followingId": "usr_marcus",
+      "createdAt": "2026-12-10T05:52:01.098Z"
+    },
+    {
+      "followerId": "usr_hannah",
+      "followingId": "usr_priya",
+      "createdAt": "2026-12-13T05:52:01.098Z"
+    },
+    {
+      "followerId": "usr_hannah",
+      "followingId": "usr_elena",
+      "createdAt": "2026-12-18T05:52:01.098Z"
+    },
+    {
+      "followerId": "usr_4f17db2ae30e",
+      "followingId": "usr_elena",
+      "createdAt": "2026-12-28T07:02:53.670Z"
+    }
+  ],
+  "bookmarks": [
+    {
+      "userId": "usr_elena",
+      "postId": "pst_fast_mobile_reading",
+      "createdAt": "2026-12-28T03:52:01.098Z"
+    },
+    {
+      "userId": "usr_elena",
+      "postId": "pst_xss_safe_markdown",
+      "createdAt": "2026-12-27T05:52:01.098Z"
+    },
+    {
+      "userId": "usr_marcus",
+      "postId": "pst_calm_interfaces",
+      "createdAt": "2026-12-28T03:52:01.098Z"
+    }
+  ],
+  "likes": [
+    {
+      "userId": "usr_marcus",
+      "targetType": "post",
+      "targetId": "pst_calm_interfaces",
+      "createdAt": "2026-12-28T03:52:01.098Z"
+    },
+    {
+      "userId": "usr_priya",
+      "targetType": "post",
+      "targetId": "pst_calm_interfaces",
+      "createdAt": "2026-12-28T03:52:01.098Z"
+    },
+    {
+      "userId": "usr_david",
+      "targetType": "post",
+      "targetId": "pst_calm_interfaces",
+      "createdAt": "2026-12-28T04:52:01.098Z"
+    },
+    {
+      "userId": "usr_hannah",
+      "targetType": "post",
+      "targetId": "pst_calm_interfaces",
+      "createdAt": "2026-12-28T04:52:01.098Z"
+    },
+    {
+      "userId": "usr_elena",
+      "targetType": "post",
+      "targetId": "pst_fast_mobile_reading",
+      "createdAt": "2026-12-28T02:52:01.098Z"
+    },
+    {
+      "userId": "usr_david",
+      "targetType": "post",
+      "targetId": "pst_fast_mobile_reading",
+      "createdAt": "2026-12-28T02:52:01.098Z"
+    },
+    {
+      "userId": "usr_elena",
+      "targetType": "post",
+      "targetId": "pst_white_space_culture",
+      "createdAt": "2026-12-28T00:52:01.098Z"
+    },
+    {
+      "userId": "usr_hannah",
+      "targetType": "post",
+      "targetId": "pst_white_space_culture",
+      "createdAt": "2026-12-28T01:52:01.098Z"
+    },
+    {
+      "userId": "usr_marcus",
+      "targetType": "post",
+      "targetId": "pst_xss_safe_markdown",
+      "createdAt": "2026-12-27T17:52:01.098Z"
+    },
+    {
+      "userId": "usr_elena",
+      "targetType": "comment",
+      "targetId": "cmt_1",
+      "createdAt": "2026-12-28T04:52:01.098Z"
+    },
+    {
+      "userId": "usr_priya",
+      "targetType": "comment",
+      "targetId": "cmt_1",
+      "createdAt": "2026-12-28T04:52:01.098Z"
+    }
+  ],
+  "sessions": [
+    {
+      "tokenHash": "be9af5c10572184f1ba180686859f6c17e274e809627375d806db3acbf3d3db5",
+      "userId": "usr_4f17db2ae30e",
+      "createdAt": "2026-12-28T07:00:19.504Z",
+      "expiresAt": "2027-01-04T07:00:19.504Z"
+    }
+  ]
+}
+
