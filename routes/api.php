@@ -61,5 +61,6 @@ Route::post('/admin/categories', [AdminController::class, 'createCategory']);
 Route::delete('/admin/categories/{id}', [AdminController::class, 'deleteCategory']);
 Route::post('/admin/users/{id}/ban', [AdminController::class, 'ban']);
 Route::post('/uploads', [UploadController::class, 'store']);
+Route::get('/media/{path}', [UploadController::class, 'show'])->where('path', '.*');
 Route::post('/auth/forgot-password', [PasswordController::class, 'forgot']);
 Route::post('/auth/reset-password', [PasswordController::class, 'reset']);
