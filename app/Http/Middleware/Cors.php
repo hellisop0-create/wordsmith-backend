@@ -19,7 +19,12 @@ class Cors
         ];
 
         $origin = (string) $request->headers->get('Origin', '');
-        $response = $next($request);
+
+        if ($request->getMethod() === 'OPTIONS') {
+            $response = response('', 204);
+        } else {
+            $response = $next($request);
+        }
 
         if ($origin !== '' && in_array($origin, array_filter($allowedOrigins), true)) {
             $response->headers->set('Access-Control-Allow-Origin', $origin);
