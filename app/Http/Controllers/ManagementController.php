@@ -1,0 +1,14 @@
+<?php
+namespace App\Http\Controllers;
+use App\Models\Post;
+use App\Models\User;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\DB;
+
+class ManagementController extends Controller {
+ private function user(Request $r){$t=$r->bearerToken()?:$r->cookie('ws_session');$s=$t?DB::table('sessions_api')->where('token_hash',hash('sha256',$t))->where('expires_at','>',now())->first():null;return $s?User::find($s->user_id):null;}
+ public function updatePost(Request $r,int $id){$u=$this->user($r);$p=Post::findOrFail($id);if(!$u||($p->user_id!==$u->id&&$u->role!=='admin'))return response()->json(['error'=>'Not found.'],404);$d=$r->validate(['title'=>'required|string|max:180','excerpt'=>'nullable|string|max:500','content'=>'required|string|max:100000','status'=>'nullable|in:draft,published,unpublished','tags'=>'nullable|array','coverUrl'=>'nullable|url|max:500']);$requested=$d['status']??$p->status;$nextStatus=($requested==='published'&&$u->role!=='admin')?'pending':$requested;$p->fill(['title'=>$d['title'],'excerpt'=>$d['excerpt']??'','content'=>$d['content'],'status'=>$nextStatus,'tags'=>$d['tags']??$p->tags,'cover_url'=>$d['coverUrl']??$p->cover_url]);if($p->status==='published'&&!$p->published_at)$p->published_at=now();if($p->status!=='published')$p->published_at=null;$p->save();return response()->json(['post'=>$p,'message'=>$nextStatus==='pending'?'Done from your side, let the admin approve it.':null]);}
+ public function deletePost(Request $r,int $id){$u=$this->user($r);$p=Post::findOrFail($id);if(!$u||($p->user_id!==$u->id&&$u->role!=='admin'))return response()->json(['error'=>'Not found.'],404);$p->delete();return response()->json(['ok'=>true]);}
+ public function updateProfile(Request $r){$u=$this->user($r);if(!$u)return response()->json(['error'=>'Please sign in to continue.'],401);$d=$r->validate(['displayName'=>'required|string|min:2|max:60','bio'=>'nullable|string|max:500','location'=>'nullable|string|max:120','website'=>'nullable|url|max:500','avatarUrl'=>'nullable|url|max:500']);$u->update(['name'=>$d['displayName'],'display_name'=>$d['displayName'],'bio'=>$d['bio']??'','location'=>$d['location']??'','website'=>$d['website']??'','avatar_url'=>$d['avatarUrl']??'']);return response()->json(['user'=>$u]);}
+ public function report(Request $r){$u=$this->user($r);if(!$u)return response()->json(['error'=>'Please sign in to continue.'],401);$d=$r->validate(['targetType'=>'required|in:post,comment,user','targetId'=>'required|integer','reason'=>'required|string|max:100','details'=>'nullable|string|max:1000']);$id=DB::table('reports')->insertGetId(['reporter_id'=>$u->id,'target_type'=>$d['targetType'],'target_id'=>$d['targetId'],'reason'=>$d['reason'],'details'=>$d['details']??null,'status'=>'pending','created_at'=>now(),'updated_at'=>now()]);return response()->json(['id'=>$id,'status'=>'pending'],201);}
+}
